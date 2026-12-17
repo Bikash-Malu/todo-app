@@ -8,6 +8,10 @@
 
   <ItemGroup>
     <Compile Remove="Frontend\**" />
+    <Compile Remove="AzureApp.Tests\**" />
+    <Content Remove="AzureApp.Tests\**" />
+    <EmbeddedResource Remove="AzureApp.Tests\**" />
+    <None Remove="AzureApp.Tests\**" />
     <Content Remove="Frontend\**" />
     <EmbeddedResource Remove="Frontend\**" />
     <None Remove="Frontend\**" />

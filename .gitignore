@@ -9,3 +9,5 @@ publish/
 Frontend/node_modules/
 Frontend/dist/
 Frontend/.env.production
+AzureApp.Tests/bin/
+AzureApp.Tests/obj/
