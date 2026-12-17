@@ -1,0 +1,11 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+publish/
+
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env.production
